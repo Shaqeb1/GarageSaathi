@@ -1,0 +1,43 @@
+name: classic_automotive
+description: Internal workshop operations app for Classic Automotive (three-branch Indian garage).
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.5
+  http: ^1.6.0
+  intl: ^0.20.3
+  material_ui: ^1.12.0
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  path_provider: ^2.1.6
+  image_picker: ^1.2.4
+  file_picker: ^13.5.0
+  archive: ^4.7.1
+  crypto: ^3.0.7
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  path_provider_platform_interface: ^2.1.3
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Variable.ttf
+  assets:
+    - assets/images/classic-automotive-logo-new.png

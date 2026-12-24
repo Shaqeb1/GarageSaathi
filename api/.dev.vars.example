@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local Wrangler development only (never commit .dev.vars)
+ENVIRONMENT=local
+AUTH_MODE=dev
+FIREBASE_PROJECT_ID=classic-automotive-local

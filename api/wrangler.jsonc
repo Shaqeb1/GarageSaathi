@@ -1,0 +1,59 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "classic-automotive-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "vars": {
+    "ENVIRONMENT": "local",
+    "AUTH_MODE": "dev",
+    "TIMEZONE": "Asia/Kolkata",
+    "FIREBASE_PROJECT_ID": "classic-automotive-local",
+    "FEATURE_FLAGS": "{\"express_wash_pilot\":true,\"offline_drafts\":false}"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "classic_automotive_local",
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "env": {
+    "staging": {
+      "name": "classic-automotive-api-staging",
+      "vars": {
+        "ENVIRONMENT": "staging",
+        "AUTH_MODE": "firebase",
+        "TIMEZONE": "Asia/Kolkata",
+        "FIREBASE_PROJECT_ID": "REPLACE_WITH_STAGING_PROJECT_ID",
+        "FEATURE_FLAGS": "{\"express_wash_pilot\":true,\"offline_drafts\":false}"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "classic_automotive_staging",
+          "database_id": "REPLACE_WITH_STAGING_D1_DATABASE_ID",
+          "migrations_dir": "migrations"
+        }
+      ]
+    },
+    "production": {
+      "name": "classic-automotive-api-prod",
+      "vars": {
+        "ENVIRONMENT": "production",
+        "AUTH_MODE": "firebase",
+        "TIMEZONE": "Asia/Kolkata",
+        "FIREBASE_PROJECT_ID": "REPLACE_WITH_PRODUCTION_PROJECT_ID",
+        "FEATURE_FLAGS": "{\"express_wash_pilot\":true,\"offline_drafts\":false}"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "classic_automotive_prod",
+          "database_id": "REPLACE_WITH_PRODUCTION_D1_DATABASE_ID",
+          "migrations_dir": "migrations"
+        }
+      ]
+    }
+  }
+}
